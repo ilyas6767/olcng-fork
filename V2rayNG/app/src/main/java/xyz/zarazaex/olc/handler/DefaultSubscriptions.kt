@@ -43,6 +43,7 @@ object DefaultSubscriptions {
             "https://ghfast.top/https://raw.githubusercontent.com/ANT1VEN0M/Bunker-Auto-Engine/refs/heads/main/sub/fast.txt",
             "https://gist.githubusercontent.com/Diman331/8c868070c0b5a5ec0c7d94507717b67b/raw/subscription.txt",
             "https://ghfast.top/https://raw.githubusercontent.com/GooseDev72/netherite-parser/refs/heads/main/sub/default",
+            "https://p.kfwl.lol/h=b5bd7fe2521508f1/url/https://tunpass.online/sub/internet?key=7640327309_79df3f680520",
         ),
         WHITELIST_NAME to listOf(
             "https://translate.yandex.ru/translate?url=https://raw.githack.com/igareck/vpn-configs-for-russia/main/Vless-Reality-White-Lists-Rus-Mobile.txt&lang=de-de",
