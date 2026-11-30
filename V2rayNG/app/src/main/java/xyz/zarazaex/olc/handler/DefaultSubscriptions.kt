@@ -35,7 +35,7 @@ object DefaultSubscriptions {
             "https://hub.mos.ru/akelladejavu/bunker/-/raw/main/BLACKxBUNKER.txt",
             "https://raw.githack.com/linspisokobhod/linspisokobhod.github.io/refs/heads/main/sub/WIFI.txt",
             "https://translate.yandex.ru/translate?url=https://raw.githubusercontent.com/Maskkost93/kizyak-vpn-4.0/refs/heads/main/kizyakbeta7.txt&lang=de-de",
-            "https://gate-v1.aska.not-a-projects.xyz/a-sb/djMsOTMzLDE3OTUzNTg5ODA.fuk3an5Hg6K-zd90Yge3ZJeyfVXiHiwnazAhUMiXnrQ",
+            "https://p.kfwl.lol/h=e376baae52c1e33f/url/https://gate-v1.aska.not-a-projects.xyz/a-sb/djMsOTMzLDE3OTU4NDA0NTU.hZ1I3ONpTuC_MVzm2x1ELe1Ghfo1tH-xIWfbtNrQn2o",
             "https://ghfast.top/https://raw.githubusercontent.com/ANT1VEN0M/Bunker-Auto-Engine/main/sub/discord_b64.txt",
             "https://ghfast.top/https://raw.githubusercontent.com/ANT1VEN0M/Bunker-Auto-Engine/refs/heads/main/sub/youtube.txt",
             "https://ghfast.top/https://raw.githubusercontent.com/ANT1VEN0M/Bunker-Auto-Engine/refs/heads/main/sub/gold.txt",
