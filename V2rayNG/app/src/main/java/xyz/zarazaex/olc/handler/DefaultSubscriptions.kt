@@ -61,6 +61,8 @@ object DefaultSubscriptions {
             "https://translate.yandex.ru/translate?url=https://raw.githubusercontent.com/ksenkovsolo/HardVPN-bypass-WhiteLists-/refs/heads/main/vpn-lte/WHITELIST-ALL.txt&lang=de-de",
             "https://translate.yandex.ru/translate?url=https://raw.githubusercontent.com/Andrejewild/bypass-whitelist-vpn/refs/heads/main/sub.txt&lang=de-de",
             "https://translate.yandex.ru/translate?url=https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/refs/heads/main/ru_configs.txt&lang=de-de",
+            "https://translate.yandex.ru/translate?url=https://raw.githubusercontent.com/whoahaow/rjsxrd/refs/heads/main/githubmirror/bypass/bypass-all.txt&lang=de-de",
+            "https://translate.yandex.ru/translate?url=https://raw.githubusercontent.com/hussaroff/lte-universal-checked/refs/heads/main/whitelist.txt&lang=de-de",
         ),
     )
 
